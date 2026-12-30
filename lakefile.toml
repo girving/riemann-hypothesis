@@ -3,7 +3,6 @@
 platformIndependent = true
 
 name = "GRH"
-srcDir = "src"
 defaultTargets = ["Lib", "New", "Main"]
 moreLeanArgs = ["--tstack=400000"]
 
@@ -47,16 +46,6 @@ globs = ["New.+"]
 [[lean_lib]]
 name = "Main"
 roots = ["Statements", "Main"]
-
-[[lean_lib]]
-name = "Challenge"
-srcDir = ".."
-
-# Added for the shared build cache. It is not part of the original project.
-[[lean_exe]]
-name = "cache"
-root = "scripts.Cache"
-srcDir = ".."
 
 # Stock Lake also reads this file as its cache-service configuration (LAKE_CONFIG).
 [cache]
